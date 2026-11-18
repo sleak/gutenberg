@@ -1,0 +1,13 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "DummyBlockName",
+    "title": "DummyBlockTitle",
+    "category": "DummyCategory",
+    "textdomain": "DummyTextDomain",
+    "supports": {
+        "html": false
+    },
+    "editorStyle": "file:./editor.css",
+    "render": "file:./render.php"
+}
