@@ -11,7 +11,7 @@ description: >-
 
 The package version is the git tag. `composer.json` and `package.json` have no version field. Do not add one. `package.json` stays private.
 
-Gutenberg requires PHP `^8.3`, Illuminate `^13`, and `roots/acorn` `^6`.
+Gutenberg requires PHP `^8.4`, Illuminate `^13`, and `roots/acorn` `^6`.
 
 ## Before the commit
 

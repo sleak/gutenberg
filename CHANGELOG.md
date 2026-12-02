@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 1.1.0 - 2026-12-02
+
+- PHP 8.4 is the only supported version.
+- Tests run on Pest 5.3 and Vitest 5.
+
 ## 1.0.1 - 2026-11-30
 
 - Requires PHP 8.3 and Laravel 13, which Acorn 6 already requires.
